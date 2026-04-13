@@ -1,0 +1,36 @@
+
+---
+
+# 📄 **texture.txt** (simple project explanation)
+
+```txt
+Project Name: Gold Price Time Series Analysis
+
+This project is about studying gold prices over a long period of time.
+
+We use a dataset that contains monthly gold prices from 1833 to 2026. 
+The goal is to understand how gold prices have changed and to predict future prices.
+
+Steps in the project:
+1. Load the dataset using Python
+2. Clean and format the data
+3. Convert dates into proper format
+4. Visualize the data using graphs
+5. Analyze trends and patterns
+6. Apply time series models like ARIMA
+7. Forecast future prices
+
+Tools used:
+- Python
+- Pandas
+- Matplotlib
+
+Concepts used:
+- Time Series Analysis
+- Moving Average
+- Forecasting
+
+Outcome:
+We can understand past trends and make predictions about future gold prices.
+
+This project is useful for learning data analysis and financial forecasting.
